@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Scraped knowledge base
+data/
+
+# OS
+.DS_Store
